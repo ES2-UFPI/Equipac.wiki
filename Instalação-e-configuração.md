@@ -36,5 +36,5 @@ Para isso basta rodar esse comando de dentro da pasta do projeto.
 
 > Installation - Laravel - The PHP Framework For Web Artisans. Disponível em: https://laravel.com/docs/5.8. Acessado em: 26 de Mar, 2019
 
-
+> Turini, Rodrigo. PHP e Laravel: Crie aplicações web como um verdadeiro artesão. https://www.casadocodigo.com.br/products/livro-laravel-php: Editora, Casa do Código.
 
