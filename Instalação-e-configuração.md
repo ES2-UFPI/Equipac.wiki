@@ -7,6 +7,7 @@
 # Composer
 O instalador irá baixar o compositor para você e configurar sua variável de ambiente PATH para que você possa simplesmente chamar `composer` de qualquer diretório.
 Faça o download e execute o <a href="https://getcomposer.org/Composer-Setup.exe">Composer-Setup.exe</a> - ele instalará a versão mais recente do compositor sempre que for executada.
+Somente com isso já temos nosso composer funcionando, basta acessar o power shell ou cmd e digitar `composer` para ver o mesmo funcionando.
 
 # Laravel
 Instalador Via Laravel
@@ -21,5 +22,19 @@ Certifique-se de colocar o diretório `bin` do fornecedor em todo o sistema do c
 Uma vez instalado, o comando criará uma nova instalação do Laravel no diretório que você especificar. Por exemplo, criará um diretório chamado **Equipac** contendo uma nova instalação do Laravel com todas as dependências do Laravel já instaladas:
 
 `laravel new Equipac`
+
+# Servidor
+Normalmente usamos o próprio Apache do servidor em que fazermos deploy, mas em ambiente de desenvolvimento, podemos servir nossa aplicação utilizando o comando:
+
+`php artisan serve`
+
+Ele executa a aplicação no servidor de desenvolvimento do PHP. 
+Para isso basta rodar esse comando de dentro da pasta do projeto.
+
+# Referências
+> Paegle, Marcos. Instalando o Composer (Windows). Criado em: 19 de Dez, 2016. Disponível em: https://medium.com/@marcos.paegle/php-moderno-instalando-o-composer-windows-d45c29ba1fe1. Acessado em: 1 de Abr, 2019
+
+> Installation - Laravel - The PHP Framework For Web Artisans. Disponível em: https://laravel.com/docs/5.8. Acessado em: 26 de Mar, 2019
+
 
 
