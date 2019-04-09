@@ -29,13 +29,13 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 ## Retrospectiva
 
-## O que foi feito?
+### O que foi feito?
 - Implementação;
 
-## O que não foi feito?
+### O que não foi feito?
 - Implementação;
 
-## Dificuldades
+### Dificuldades
 - 
 - 
 - 
