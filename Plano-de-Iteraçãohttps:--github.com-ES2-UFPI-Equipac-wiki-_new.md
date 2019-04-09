@@ -14,8 +14,8 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 |Papel |Nome |Github |
 |:-----------------------:|:---------------:|:----------------:|
-|Desenvolvedor e Avaliador|João Victor      |@--               |
-|Desenvolvedor e Avaliador|Jorge Luis       |@--               |
+|Desenvolvedor e Avaliador|João Victor      |@victor_campelo   |
+|Desenvolvedor e Avaliador|Jorge Luis       |@Jorgeluispinho   |
 |Desenvolvedor e Avaliador|Messias Henrique |@messias-henrique |
 
 # História Planejada
