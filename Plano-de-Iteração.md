@@ -2,7 +2,7 @@
 
 |Data       |Versão |Descrição |Autor |
 |:---------:|:-----:|:--------:|:----:|
-|09/04/2019 |1.0.0  | Definição da primeira iteração| Victor Campelo|
+|09/04/2019 |1.0.0  | Definição da 1ª iteração| Victor Campelo|
 # 1ª Iteração
 ## Informações básicas
 |Descrição           |Valor|
