@@ -1,11 +1,16 @@
+## Histórico de revisões deste documento
+
+|Data       |Versão |Descrição |Autor |
+|:---------:|:-----:|:--------:|:----:|
+|09/04/2019 |1.0.0  | Definição da primeira iteração| Victor Campelo|
 # 1ª Iteração
 ## Informações básicas
 |Descrição           |Valor|
 |:---------------------:|:------------:|
 |**Número de iteração** |1             |
 |**Data de início**     |09/04/2019    |
+|**Data de término**    |23/04/2019    |
 |**Duração**            |15 dias       |
-|**Data de término**    |23/04/2019|
 |**Pontos planejados**  |61            |
 
 ## Papéis
