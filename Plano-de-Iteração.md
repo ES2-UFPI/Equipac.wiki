@@ -25,4 +25,105 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 ## História Planejada
 
-<table style="undefined;table-layout: fixed; width: 1200px"><colgroup><col style="width: 106px"><col style="width: 907px"><col style="width: 79px"><col style="width: 108px"></colgroup> <tr> <th>Caso deUso</th> <th>Atividades</th> <th>Pontos</th> <th>Finalizada</th> </tr> <tr> <td rowspan="2">UC3</td> <td>Cadastro de chamado</td> <td>13</td> <td><ul><li> [ ] ok</li></ul></td> </tr> <tr> <td>Cancelamento de um chamado</td> <td>2</td> <td><ul><li> [ ] ok</li></ul></td> </tr> <tr> <td rowspan="2">UC4</td> <td>Cadastro de equipamento</td> <td>13</td> <td><ul><li> [ ] ok</li></ul></td> </tr> <tr> <td>Finalização do conserto de um equipamento</td> <td>5</td> <td><ul><li> [ ] ok</li></ul></td> </tr> <tr> <td rowspan="4">UC7</td> <td>Cadastro de usuario</td> <td>8</td> <td><ul><li> [ ] ok</li></ul></td> </tr> <tr> <td>Exclusão de usuário</td> <td>2</td> <td><ul><li> [ ] ok</li></ul></td> </tr> <tr> <td>Alteração de um usuário(Edição)</td> <td>2</td> <td><ul><li> [ ] ok</li></ul></td> </tr> <tr> <td>Analise das credenciais do usuário</td> <td>8</td> <td><ul><li> [ ] ok</li></ul></td> </tr> <tr> <td rowspan="2">UC8</td> <td>Cadastro de solicitação de atendimento</td> <td>3</td> <td><ul><li> [ ] ok</li></ul></td> </tr> <tr> <td>Exclusão de atendimento</td> <td>1</td> <td><ul><li> [ ] ok</li></ul></td> </tr> <tr> <td rowspan="2">UC9</td> <td>Cadastro de solicitação de manutenção</td> <td>3</td> <td><ul><li> [ ] ok</li></ul></td> </tr> <tr> <td>Exclusão manutenção</td> <td>1</td> <td><ul><li> [ ] ok</li></ul></td> </tr></table>
+<table cellspacing="0" border="0">
+	<colgroup span="2" width="208"></colgroup>
+	<colgroup width="288"></colgroup>
+	<colgroup span="3" width="208"></colgroup>
+	<tr>
+		<td height="17" align="center"><b>Iteração</b></td>
+		<td align="center"><b><font face="Liberation Serif">Caso de Uso</font></b></td>
+		<td align="center"><b><font face="Liberation Serif">Atividades</font></b></td>
+		<td align="center"><b><font face="Liberation Serif">Responsável</font></b></td>
+		<td align="center"><b><font face="Liberation Serif">Pontos</font></b></td>
+		<td align="center"><b><font face="Liberation Serif">Finalizada</font></b></td>
+	</tr>
+	<tr>
+		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td rowspan=2 align="center"><font face="Liberation Serif">UC3</font></td>
+		<td align="left"><font face="Liberation Serif">Cadastro de chamado</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+	<tr>
+		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Cancelamento de um chamado</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="2" sdnum="1046;"><font face="Liberation Serif">2</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+	<tr>
+		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td rowspan=2 align="center"><font face="Liberation Serif">UC4</font></td>
+		<td align="left"><font face="Liberation Serif">Cadastro de equipamento</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+	<tr>
+		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Finalização do conserto de um equipamento</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
+		<td align="center" sdval="5" sdnum="1046;"><font face="Liberation Serif">5</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+	<tr>
+		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td rowspan=4 align="center" valign=middle><font face="Liberation Serif">UC7</font></td>
+		<td align="left"><font face="Liberation Serif">Cadastro de usuário</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="8" sdnum="1046;"><font face="Liberation Serif">8</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+	<tr>
+		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Exclusão de usuário</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="2" sdnum="1046;"><font face="Liberation Serif">2</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+	<tr>
+		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Alteração de um usuário(Edição)</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="2" sdnum="1046;"><font face="Liberation Serif">2</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+	<tr>
+		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Analise das credenciais do usuário</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="8" sdnum="1046;"><font face="Liberation Serif">8</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+	<tr>
+		<td height="18" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td rowspan=2 align="center"><font face="Liberation Serif">UC8</font></td>
+		<td align="left"><font face="Liberation Serif">Cadastro de solicitação de atendimento</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="3" sdnum="1046;"><font face="Liberation Serif">3</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+	<tr>
+		<td height="18" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Exclusão de atendimento</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="1" sdnum="1046;"><font face="Liberation Serif">1</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+	<tr>
+		<td height="18" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td rowspan=2 align="center"><font face="Liberation Serif">UC9</font></td>
+		<td align="left"><font face="Liberation Serif">Cadastro de solicitação de manutenção</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="3" sdnum="1046;"><font face="Liberation Serif">3</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+	<tr>
+		<td height="18" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Exclusão de manutenção</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="1" sdnum="1046;"><font face="Liberation Serif">1</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+</table>
