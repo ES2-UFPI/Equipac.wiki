@@ -77,7 +77,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 	</tr>
 	<tr>
 		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Exclusão de usuário</font></td>
+		<td align="left"><font face="Liberation Serif">Listar usuário</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
 		<td align="center" sdval="2" sdnum="1046;"><font face="Liberation Serif">2</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
@@ -106,7 +106,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 	</tr>
 	<tr>
 		<td height="18" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Exclusão de atendimento</font></td>
+		<td align="left"><font face="Liberation Serif">Listar atendimento</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
 		<td align="center" sdval="1" sdnum="1046;"><font face="Liberation Serif">1</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
@@ -121,7 +121,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 	</tr>
 	<tr>
 		<td height="18" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Exclusão de manutenção</font></td>
+		<td align="left"><font face="Liberation Serif">Listar manutenções</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
 		<td align="center" sdval="1" sdnum="1046;"><font face="Liberation Serif">1</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
