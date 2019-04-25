@@ -2,8 +2,9 @@
 
 |Data       |Versão |Descrição |Autor |
 |:---------:|:-----:|:--------:|:----:|
-|09/04/2019 |1.0.0  | Definição da 1ª iteração  | Victor Campelo   |
-
+|09/04/2019 |1.0.0  | Definição da 1ª iteração                 | Victor Campelo   |
+|25/04/2019  |1.0.1  | Adição da retrospectiva da 1ª iteração   | Messias Henrique |
+|25/04/2019  |1.1.0  | Definição da 2ª iteração  | Messias Henrique |
 # 1ª Iteração
 ## Informações básicas
 |Descrição           |Valor|
@@ -128,3 +129,39 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
 </table>
+
+## Retrospectiva
+
+### O que foi feito?
+* Implementações das interfaces, e regras de negócio, de cadastro de Usuário e de Bolsista, assim como a verificação dos dados de login de um Usuário.
+* Implementação da funcionalidade de cadastro de um chamado;
+* Implementação da funcionalidade de cadastro de um equipamento;
+* Implementação da funcionalidade de cadastro de Solicitação de Atendimento, assim como a listagem desses atendimentos.
+* Implementação da funcionalidade de cadastro de Solicitação de Manutenção, assim como a listagem dessas manutenções.
+
+### O que não foi feito?
+* 
+### Dificuldades
+* Falta de conhecimento sobre o ambiente de desenvolvimento, e sobre as linguagens utilizadas.
+
+# 2ª Iteração
+## Informações básicas
+|Descrição           |Valor|
+|:---------------------:|:------------:|
+|**Número de iteração** |2             |
+|**Data de início**     |25/04/2019    |
+|**Data de término**    |07/05/2019    |
+|**Duração**            |13 dias       |
+|**Pontos planejados**  |          |
+
+## Papéis
+
+Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (**Done**). No entanto, um integrante não pode revisar o código implementado por ele mesmo.
+
+|Papel |Nome |Github |
+|:-----------------------:|:---------------:|:----------------:|
+|Desenvolvedor e Avaliador|João Victor      |[@victor_campelo](https://github.com/VictorCampelo "Victor Campelo")|
+|Desenvolvedor e Avaliador|Jorge Luis       |[@Jorgeluispinho](https://github.com/Jorgeluispinho "Jorge Luis")|
+|Desenvolvedor e Avaliador|Messias Henrique |[@messias-henrique](https://github.com/messias-henrique "Messias Henrique")|
+
+## História Planejada
