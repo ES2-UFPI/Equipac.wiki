@@ -45,7 +45,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif">Cadastro de chamado</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 	<tr>
 		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
@@ -60,7 +60,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif">Cadastro de equipamento</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 	<tr>
 		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
@@ -75,7 +75,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif">Cadastro de usuário</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
 		<td align="center" sdval="8" sdnum="1046;"><font face="Liberation Serif">8</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 	<tr>
 		<td height="17" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
@@ -96,7 +96,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif">Analise das credenciais do usuário</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
 		<td align="center" sdval="8" sdnum="1046;"><font face="Liberation Serif">8</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 	<tr>
 		<td height="18" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
@@ -104,14 +104,14 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif">Cadastro de solicitação de atendimento</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
 		<td align="center" sdval="3" sdnum="1046;"><font face="Liberation Serif">3</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 	<tr>
 		<td height="18" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Listar atendimento</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
 		<td align="center" sdval="1" sdnum="1046;"><font face="Liberation Serif">1</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 	<tr>
 		<td height="18" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
@@ -119,14 +119,14 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif">Cadastro de solicitação de manutenção</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
 		<td align="center" sdval="3" sdnum="1046;"><font face="Liberation Serif">3</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 	<tr>
 		<td height="18" align="center"><font face="Liberation Serif">1ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Listar manutenções</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
 		<td align="center" sdval="1" sdnum="1046;"><font face="Liberation Serif">1</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 </table>
 
@@ -140,7 +140,8 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 * Implementação da funcionalidade de cadastro de Solicitação de Manutenção, assim como a listagem dessas manutenções.
 
 ### O que não foi feito?
-* 
+* Implementação da funcionalidade de finalização de um conserto de um equipamento
+* Implementação da funcionalidade de cancelamento de um chamado.
 ### Dificuldades
 * Falta de conhecimento sobre o ambiente de desenvolvimento, e sobre as linguagens utilizadas.
 
@@ -183,7 +184,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td rowspan=1 align="center"><font face="Liberation Serif"> UC1 </font></td>
 		<td align="left"><font face="Liberation Serif">Criar autenticação para bolsista</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
@@ -191,7 +192,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td rowspan=2 align="center"><font face="Liberation Serif"> UC3 </font></td>
 		<td align="left"><font face="Liberation Serif">Incluir botões para o bolsista finalizar um chamado</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">2</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
@@ -208,7 +209,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif">Incluir botões para o bolsista finalizar a manutenção de um equipamento</font></td>
 		<td align="left"><font face="Liberation Serif">
 <a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
@@ -224,7 +225,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif">Adicionar coluna com os status de manutenção dos equipamentos que serão atualizados sempre que um bolsista atribuir um status ao equipamento cadastrado
 </font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
@@ -232,56 +233,56 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td rowspan=8 align="center"><font face="Liberation Serif"> Nenhum </font></td>
 		<td align="left"><font face="Liberation Serif">Listar chamados cadastrados pelo usuário na tela do bolsista com todos os dados do usuário</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Criar botões de atribuições de manutenção para o bolsista (modificando o status do andamento da manutenção)</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">5</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Criar nova tabela para armazenando dos status do equipamento</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">1</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>  
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Fazer a relacão de todas a models com os eloquents corretos</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">5</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Organizar as rotas em web.php de Routes</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">1</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Implementar as autenticações para bolsistas (usando Middleware)</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Modificar os registros de bolsistas para ser implementados apenas na tela do supervisor</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">3</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Na tela de login do bolsista não devera aparecer registros, apenas login.</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">1</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
 </table>
