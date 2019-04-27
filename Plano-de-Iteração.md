@@ -245,7 +245,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Criar nova tabela para armazenando dos status do equipamento</font></td>
+		<td align="left"><font face="Liberation Serif">Criar nova tabela para armazenamento dos status do equipamento</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">1</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
