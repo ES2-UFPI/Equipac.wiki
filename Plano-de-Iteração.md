@@ -4,7 +4,7 @@
 |:---------:|:-----:|:--------:|:----:|
 |09/04/2019 |1.0.0  | Definição da 1ª iteração                 | Victor Campelo   |
 |25/04/2019  |1.0.1  | Adição da retrospectiva da 1ª iteração   | Messias Henrique |
-|25/04/2019  |1.1.0  | Definição da 2ª iteração  | Messias Henrique |
+|27/04/2019  |1.1.0  | Definição da 2ª iteração  | Messias Henrique |
 # 1ª Iteração
 ## Informações básicas
 |Descrição           |Valor|
@@ -153,7 +153,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 |**Data de início**     |25/04/2019    |
 |**Data de término**    |07/05/2019    |
 |**Duração**            |13 dias       |
-|**Pontos planejados**  |84            |
+|**Pontos planejados**  |78            |
 
 ## Papéis
 
@@ -182,9 +182,9 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
 		<td rowspan=1 align="center"><font face="Liberation Serif"> UC1 </font></td>
-		<td align="left"><font face="Liberation Serif">Criar autenticação para bolsista</font></td>
+		<td align="left"><font face="Liberation Serif">Criar autenticação para bolsista (utilizando Middleware)</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
@@ -262,13 +262,6 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif">Organizar as rotas em web.php de Routes</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">1</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
-	</tr>
-        <tr>
-		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Implementar as autenticações para bolsistas (usando Middleware)</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
