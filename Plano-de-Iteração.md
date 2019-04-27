@@ -153,7 +153,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 |**Data de início**     |25/04/2019    |
 |**Data de término**    |07/05/2019    |
 |**Duração**            |13 dias       |
-|**Pontos planejados**  |          |
+|**Pontos planejados**  |84            |
 
 ## Papéis
 
