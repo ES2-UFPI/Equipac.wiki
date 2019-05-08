@@ -189,6 +189,14 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td rowspan=1 align="center"><font face="Liberation Serif"> UC2 </font></td>
+		<td align="left"><font face="Liberation Serif">Implementação da tela de Supervisor e suas funcionalidades.</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
 		<td rowspan=2 align="center"><font face="Liberation Serif"> UC3 </font></td>
 		<td align="left"><font face="Liberation Serif">Incluir botões para o bolsista finalizar um chamado</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
@@ -205,7 +213,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 	</tr>
          <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
-		<td rowspan=3 align="center"><font face="Liberation Serif"> UC4 </font></td>
+		<td rowspan=4 align="center"><font face="Liberation Serif"> UC4 </font></td>
 		<td align="left"><font face="Liberation Serif">Incluir botões para o bolsista finalizar a manutenção de um equipamento</font></td>
 		<td align="left"><font face="Liberation Serif">
 <a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
@@ -228,7 +236,6 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
-		<td rowspan=1 align="center"><font face="Liberation Serif"> UC3 </font></td>
 		<td align="left"><font face="Liberation Serif">Adicionar coluna com os status de manutenção dos equipamentos que serão atualizados sempre que um bolsista atribuir um status ao equipamento cadastrado
 </font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
