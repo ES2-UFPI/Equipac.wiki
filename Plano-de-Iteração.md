@@ -245,10 +245,10 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
 		<td rowspan=8 align="center"><font face="Liberation Serif"> Nenhum </font></td>
-		<td align="left"><font face="Liberation Serif">Listar chamados cadastrados pelo usuário na tela do bolsista com todos os dados do usuário</font></td>
+		<td align="left"><font face="Liberation Serif">Listar chamados cadastrados pelo usuário na tela do bolsista.</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
