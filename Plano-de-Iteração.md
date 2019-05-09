@@ -3,8 +3,11 @@
 |Data       |Versão |Descrição |Autor |
 |:---------:|:-----:|:--------:|:----:|
 |09/04/2019 |1.0.0  | Definição da 1ª iteração                 | Victor Campelo   |
-|25/04/2019  |1.0.1  | Adição da retrospectiva da 1ª iteração   | Messias Henrique |
-|27/04/2019  |1.1.0  | Definição da 2ª iteração  | Messias Henrique |
+|25/04/2019 |1.0.1  | Adição da retrospectiva da 1ª iteração   | Messias Henrique |
+|27/04/2019 |1.1.0  | Definição da 2ª iteração                 | Messias Henrique |
+|09/05/2019 |1.1.1  | Adição da retrospectiva da 2ª iteração   | Jorge Luis       |  
+|10/05/2019 |1.2.0  | Definição da 3ª iteração                 | Jorge Luis       |  
+
 # 1ª Iteração
 ## Informações básicas
 |Descrição           |Valor|
@@ -293,3 +296,35 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 </table>
+
+## Retrospectiva
+
+### O que foi feito?
+* 
+*
+
+### O que não foi feito?
+* 
+* 
+### Dificuldades
+* 
+
+# 3ª Iteração
+## Informações básicas
+|Descrição           |Valor|
+|:---------------------:|:------------:|
+|**Número de iteração** |3             |
+|**Data de início**     |09/05/2019    |
+|**Data de término**    |xx/05/2019    |
+|**Duração**            |xx dias       |
+|**Pontos planejados**  |xx            |
+
+## Papéis
+
+Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (**Done**). No entanto, um integrante não pode revisar o código implementado por ele mesmo.
+
+|Papel |Nome |Github |
+|:-----------------------:|:---------------:|:----------------:|
+|Desenvolvedor e Avaliador|João Victor      |[@victor_campelo](https://github.com/VictorCampelo "Victor Campelo")|
+|Desenvolvedor e Avaliador|Jorge Luis       |[@Jorgeluispinho](https://github.com/Jorgeluispinho "Jorge Luis")|
+|Desenvolvedor e Avaliador|Messias Henrique |[@messias-henrique](https://github.com/messias-henrique "Messias Henrique")|
