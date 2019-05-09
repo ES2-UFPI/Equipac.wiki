@@ -287,7 +287,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Na tela de login do bolsista não deverá aparecer registros, apenas login.</font></td>
+		<td align="left"><font face="Liberation Serif">Na tela principal não deverá aparecer a opção de registrar bolsista, apenas a opção de login.</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">1</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
