@@ -345,12 +345,21 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td rowspan=1 align="center"><font face="Liberation Serif"> UC1 </font></td>
+		<td rowspan=2 align="center"><font face="Liberation Serif"> UC1 </font></td>
 		<td align="left"><font face="Liberation Serif">Listagem de bolsistas feito pelo supervisor</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">5</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Desativação do bolsista feito pelo supervisor</font></td>
+		<td align="left"><font face="Liberation Serif">
+<a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">3</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
 		<td rowspan=1 align="center"><font face="Liberation Serif"> UC2 </font></td>
