@@ -343,107 +343,118 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="center"><b><font face="Liberation Serif">Pontos</font></b></td>
 		<td align="center"><b><font face="Liberation Serif">Finalizada</font></b></td>
 	</tr>
-	<tr>
-		<td height="17" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td rowspan=3 align="center"><font face="Liberation Serif">UC1</font></td>
-		<td align="left"><font face="Liberation Serif">Listagem de bolsistas feito pelo supervisor</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">5</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
-	</tr>
-	<tr>
-		<td height="17" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Desativação do bolsista feito pelo supervisor</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="2" sdnum="1046;"><font face="Liberation Serif">3</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
-	</tr>
-
         <tr>
-		<td height="17" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Edição de registro de um bolsista feito pelo supervisor</font></td>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td rowspan=1 align="center"><font face="Liberation Serif"> UC1 </font></td>
+		<td align="left"><font face="Liberation Serif">Criar autenticação para bolsista (utilizando Middleware)</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="2" sdnum="1046;"><font face="Liberation Serif">8</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td rowspan=1 align="center"><font face="Liberation Serif"> UC2 </font></td>
+		<td align="left"><font face="Liberation Serif">Implementação da tela de Supervisor e suas funcionalidades.</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td rowspan=2 align="center"><font face="Liberation Serif"> UC3 </font></td>
+		<td align="left"><font face="Liberation Serif">Incluir botões para o bolsista finalizar um chamado</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">2</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
-
-	<tr>
-		<td height="17" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td rowspan=2 align="center"><font face="Liberation Serif">UC2</font></td>
-		<td align="left"><font face="Liberation Serif">Listagem sobre o supervisor feito pelo Admin</font></td>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Adicionar botões de excluir chamados na tela do usuário e suas respectivas lógicas</font></td>
+		<td align="left"><font face="Liberation Serif">
+<a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
+	</tr>
+         <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td rowspan=4 align="center"><font face="Liberation Serif"> UC4 </font></td>
+		<td align="left"><font face="Liberation Serif">Incluir botões para o bolsista finalizar a manutenção de um equipamento</font></td>
+		<td align="left"><font face="Liberation Serif">
+<a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Adicionar botões de excluir equipamento na tela do usuário e suas respectivas lógicas</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Mostrar o status do atendimento do equipamento para o usuário</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">3</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Adicionar coluna com os status de manutenção dos equipamentos que serão atualizados sempre que um bolsista atribuir um status ao equipamento cadastrado
+</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td rowspan=8 align="center"><font face="Liberation Serif"> Nenhum </font></td>
+		<td align="left"><font face="Liberation Serif">Listar chamados cadastrados pelo usuário na tela do bolsista.</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Criar botões de atribuições de manutenção para o bolsista (modificando o status do andamento da manutenção)</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">5</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
-	<tr>
-		<td height="17" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Desativação de supervisor feito pelo Admin</font></td>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Criar nova tabela para armazenamento dos status do equipamento</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
-		<td align="center" sdval="5" sdnum="1046;"><font face="Liberation Serif">3</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
-	</tr>
-	<tr>
-		<td height="17" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td rowspan=2 align="center" valign=middle><font face="Liberation Serif">UC3</font></td>
-		<td align="left"><font face="Liberation Serif">Modificação do status do chamado feito pelo Bolsista</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
-		<td align="center" sdval="8" sdnum="1046;"><font face="Liberation Serif">13</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
-	</tr>
-	<tr>
-		<td height="17" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Informações sobre a solução do problema do chamado Acessado pelo Bolsista</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
-		<td align="center" sdval="2" sdnum="1046;"><font face="Liberation Serif">3</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
-	</tr>
-	
-	<tr>
-		<td height="18" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td rowspan=1 align="center"><font face="Liberation Serif">UC4</font></td>
-		<td align="left"><font face="Liberation Serif">Informações sobre a solução do problema no equipamento Acessado pelo Bolsista</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">1</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
+	</tr>  
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Fazer a relacão de todas a models com os eloquents corretos</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="3" sdnum="1046;"><font face="Liberation Serif">3</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">5</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
-	<tr>
-		<td height="18" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td rowspan=2 align="center"><font face="Liberation Serif">UC7</font></td>
-		<td align="left"><font face="Liberation Serif">Exclusão de usuário feito pelo Admin</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
-		<td align="center" sdval="3" sdnum="1046;"><font face="Liberation Serif">13</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
-	</tr>
-	<tr>
-		<td height="18" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Alteração de um usuário (Edição) feito pelo Admin</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
-		<td align="center" sdval="1" sdnum="1046;"><font face="Liberation Serif">8</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
-	</tr>
-
         <tr>
-		<td height="18" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td rowspan=3 align="center"><font face="Liberation Serif">UC10</font></td>
-		<td align="left"><font face="Liberation Serif">Cadastro de Admin feito por outro admin</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
-		<td align="center" sdval="3" sdnum="1046;"><font face="Liberation Serif">13</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Organizar as rotas em web.php de Routes</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">1</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
-	<tr>
-		<td height="18" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Listagem de Admin feito por outro admin</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
-		<td align="center" sdval="1" sdnum="1046;"><font face="Liberation Serif">5</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
-	</tr>
-
         <tr>
-		<td height="18" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
-		<td align="left"><font face="Liberation Serif">Desativação do Admin feito por outro admin</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
-		<td align="center" sdval="1" sdnum="1046;"><font face="Liberation Serif">5</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Modificar os registros de bolsistas para ser implementados apenas na tela do supervisor</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">3</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">2ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Na tela principal não deverá aparecer a opção de registrar bolsista, apenas a opção de login.</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">1</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 </table>
 
