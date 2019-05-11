@@ -320,9 +320,9 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 |Descrição           |Valor|
 |:---------------------:|:------------:|
 |**Número de iteração** |3             |
-|**Data de início**     |xx/05/2019    |
-|**Data de término**    |xx/05/2019    |
-|**Duração**            |xx dias       |
+|**Data de início**     |14/05/2019    |
+|**Data de término**    |28/05/2019    |
+|**Duração**            |15 dias       |
 |**Pontos planejados**  |87            |
 
 ## Papéis
