@@ -3,9 +3,9 @@
 |Data       |Versão |Descrição |Autor |
 |:---------:|:-----:|:--------:|:----:|
 |09/04/2019 |1.0.0  | Definição da 1ª iteração                 | Victor Campelo   |
-|25/04/2019 |1.0.1  | Adição da retrospectiva da 1ª iteração   | Messias Henrique |
+|25/04/2019 |1.0.1  | Adição da retrospectiva da 1ª iteração   | Victor Campelo   |
 |27/04/2019 |1.1.0  | Definição da 2ª iteração                 | Messias Henrique |
-|09/05/2019 |1.1.1  | Adição da retrospectiva da 2ª iteração   | Jorge Luis       |  
+|09/05/2019 |1.1.1  | Adição da retrospectiva da 2ª iteração   | Messias Henrique |  
 |10/05/2019 |1.2.0  | Definição da 3ª iteração                 | Jorge Luis       |  
 
 # 1ª Iteração
