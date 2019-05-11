@@ -300,24 +300,30 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ## Retrospectiva
 
 ### O que foi feito?
-* 
-*
+* Implementação da autenticação do login de um bolsista.
+* Criação da tela de Supervisor, assim como login, registro, autenticação de login.
+* Remoção da opção de registro de um bolsista da tela inicial, e inclusão de registro de um bolsista somente na tela de supervisor.
+* Implementação da exclusão de um equipamento.
+* Implementação funcionalidade de finalizar uma manutenção.
+* Implementação da funcionalidade de mostrar ao usuário o status da manutenção de um equipamento.
+* Listagem, na tela de um bolsista, dos chamados cadastrados por um usuário.
 
 ### O que não foi feito?
-* 
-* 
+* Inclusão do botão para o bolsista finalizar um chamado.
+
 ### Dificuldades
-* 
+* Adição de novas atividades durante o desenvolvimento.
+* O desenvolvimento das atividades do projeto foi afetado por atividades externas dos componentes do time. 
 
 # 3ª Iteração
 ## Informações básicas
 |Descrição           |Valor|
 |:---------------------:|:------------:|
 |**Número de iteração** |3             |
-|**Data de início**     |09/05/2019    |
-|**Data de término**    |24/05/2019    |
-|**Duração**            |15 dias       |
-|**Pontos planejados**  |xx            |
+|**Data de início**     |xx/05/2019    |
+|**Data de término**    |xx/05/2019    |
+|**Duração**            |xx dias       |
+|**Pontos planejados**  |87            |
 
 ## Papéis
 
