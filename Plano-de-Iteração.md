@@ -304,7 +304,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 * Criação da tela de Supervisor, assim como login, registro, autenticação de login.
 * Remoção da opção de registro de um bolsista da tela inicial, e inclusão de registro de um bolsista somente na tela de supervisor.
 * Implementação da exclusão de um equipamento.
-* Implementação funcionalidade de finalizar uma manutenção.
+* Implementação da funcionalidade de finalizar uma manutenção.
 * Implementação da funcionalidade de mostrar ao usuário o status da manutenção de um equipamento.
 * Listagem, na tela de um bolsista, dos chamados cadastrados por um usuário.
 
