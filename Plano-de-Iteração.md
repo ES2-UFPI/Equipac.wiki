@@ -429,7 +429,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">3ª Iteração</font></td>
                 <td rowspan=3 align="center"><font face="Liberation Serif"> UC10 </font></td>
-		<td align="left"><font face="Liberation Serif">Cadastro de Admin feito por outro admin</font></td>
+		<td align="left"><font face="Liberation Serif">Cadastro de Admin feito por outro Admin</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">13</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
