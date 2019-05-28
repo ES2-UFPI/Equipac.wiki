@@ -449,3 +449,21 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
 </table>
+
+## Retrospectiva
+
+### O que foi feito?
+* Implementação da autenticação do login de um bolsista.
+* Criação da tela de Supervisor, assim como login, registro, autenticação de login.
+* Remoção da opção de registro de um bolsista da tela inicial, e inclusão de registro de um bolsista somente na tela de supervisor.
+* Implementação da exclusão de um equipamento.
+* Implementação da funcionalidade de finalizar uma manutenção.
+* Implementação da funcionalidade de mostrar ao usuário o status da manutenção de um equipamento.
+* Listagem, na tela de um bolsista, dos chamados cadastrados por um usuário.
+
+### O que não foi feito?
+* 
+
+### Dificuldades
+* Concluir algumas atividades durante o desenvolvimento, com o das técnicas de autenticação de usuários.
+* O desenvolvimento das atividades do projeto foi afetado por atividades externas dos componentes do time, tempo apertado, problemas com integração contínua ocasionando mal entendimento do fluxo do projeto mas que foram resolvidos e terminado a tempo. 
