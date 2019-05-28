@@ -453,13 +453,22 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ## Retrospectiva
 
 ### O que foi feito?
-* Implementação da autenticação do login de um bolsista.
-* Criação da tela de Supervisor, assim como login, registro, autenticação de login.
-* Remoção da opção de registro de um bolsista da tela inicial, e inclusão de registro de um bolsista somente na tela de supervisor.
-* Implementação da exclusão de um equipamento.
-* Implementação da funcionalidade de finalizar uma manutenção.
-* Implementação da funcionalidade de mostrar ao usuário o status da manutenção de um equipamento.
-* Listagem, na tela de um bolsista, dos chamados cadastrados por um usuário.
+* Listagem de bolsistas feito pelo supervisor 
+* Desativação do bolsista feito pelo supervisor
+* Edição de registro de um bolsista feito pelo supervisor
+* Listagem de Admin feito por outro Admin
+* Desativação do Admin feito por outro Admin
+* Exclusão de usuário feito pelo Admin  
+* Listagem de usuários pelo admin 
+* Listagem sobre o supervisor feito pelo Admin
+* Desativação de supervisor feito pelo Admin
+* Modificação do status do chamado feito pelo Bolsista
+* Informações sobre a solução do problema do chamado Acessado pelo Bolsista
+* Informações sobre a solução do problema no equipamento Acessado pelo Bolsista
+* Cancelamento de chamados
+* Incluir botões para finalizar chamado (2ª Iteração)
+* Alteração de um usuário (Edição) feito pelo Admin 
+* Cadastro de Admin feito por outro admin 
 
 ### O que não foi feito?
 * 
