@@ -7,6 +7,7 @@
 |27/04/2019 |1.1.0  | Definição da 2ª iteração                 | Messias Henrique |
 |09/05/2019 |1.1.1  | Adição da retrospectiva da 2ª iteração   | Messias Henrique |  
 |10/05/2019 |1.2.0  | Definição da 3ª iteração                 | Jorge Luis       |  
+|10/05/2019 |1.2.1  | Adição da retrospectiva da 3ª iteração   | Jorge Luis       |  
 
 # 1ª Iteração
 ## Informações básicas
