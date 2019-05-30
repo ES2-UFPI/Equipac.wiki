@@ -1,4 +1,4 @@
-### PHPUnit
+# PHPUnit
 
 ## Configuração
 
@@ -103,4 +103,92 @@ OK (2 tests, 4 assertions)
 
   Isso significa que os testes foram aprovados.
 
+## assertEquals() and assertNull()
 
+* assertEquals() é usado para comparar o valor real da variável com o valor esperado. Queremos usá-lo para verificar se o valor da função pegarUm() é um item que existe atualmente na caixa. Como o método pegarUm() retorna um valor nulo quando a caixa está vazia, podemos usar assertNull() para verificar isso também.
+
+* Ao contrário de assertTrue(), assertFalse() e assertNull(), assertEquals() aceita dois parâmetros. O primeiro é o valor esperado e o segundo é o valor real.
+
+```php
+<?php
+use App\Caixa;
+
+class MeuPrimeiroTest extends TestCase
+{
+    public function testCaixaContemItem()
+    {
+        $caixa = new Caixa(['carro', 'mochila', 'garfo']);
+        $this->assertTrue($caixa->contem('mochila'));
+        $this->assertFalse($caixa->contem('cubo magico'));
+    }
+
+    public function testCaixaContemUmItem()
+    {
+        $caixa = new Caixa(['lençol']);
+        $this->assertEquals('lençol', $caixa->pegarUm());
+        // Null, agora a caixa está vazia
+        $this->assertNull($caixa->pegarUm());
+    }
+}
+```
+
+Execute o comando ```./vendor/bin/phpunit``` e você deverá ver:
+
+```php
+OK (3 tests, 6 assertions)
+```
+
+## assertContains(), assertCount(), and assertEmpty()
+
+* Funcionam com string. 
+*  assertContains() afirma que um valor esperado existe dentro da matriz fornecida.
+* assertCount() afirma que o número de itens na matriz corresponde à quantidade especificada
+* assertEmpty() afirma que a matriz fornecida está vazia.
+
+* Implementamos um teste para esses asserts:
+
+```php
+<?php
+use App\Caixa;
+
+class MeuPrimeiroTest extends TestCase
+{
+    public function testCaixaContemItem()
+    {
+        $caixa = new Caixa(['carro', 'mochila', 'garfo']);
+
+        $this->assertTrue($caixa->contem('mochila'));
+        $this->assertFalse($caixa->contem('cubo magico'));
+    }
+
+    public function testCaixaContemUmItem()
+    {
+        $caixa = new Caixa(['lençol']);
+
+        $this->assertEquals('lençol', $caixa->pegarUm());
+
+        // Null, agora a caixa está vazia
+        $this->assertNull($caixa->pegarUm());
+    }
+
+    public function testComecaComLetra()
+    {
+        $caixa = new Caixa(['cooler', 'mouse', 'fone', 'celular', 'computador']);
+
+        $results = $caixa->comecaCom('c');
+
+        $this->assertCount(3, $results);
+        $this->assertContains('cooler', $results);
+        $this->assertContains('celular', $results);
+        $this->assertContains('computador', $results);
+
+        // Vai devolver um array vazio
+        $this->assertEmpty($caixa->comecaCom('s'));
+    }
+}
+```
+Executando com o comando ```./vendor/bin/phpunit``` temos:
+
+```php
+OK (4 tests, 9 assertions)
+```
