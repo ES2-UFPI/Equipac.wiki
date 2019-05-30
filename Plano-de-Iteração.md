@@ -7,7 +7,8 @@
 |27/04/2019 |1.1.0  | Definição da 2ª iteração                 | Messias Henrique |
 |09/05/2019 |1.1.1  | Adição da retrospectiva da 2ª iteração   | Messias Henrique |  
 |10/05/2019 |1.2.0  | Definição da 3ª iteração                 | Jorge Luis       |  
-|10/05/2019 |1.2.1  | Adição da retrospectiva da 3ª iteração   | Jorge Luis       |  
+|29/05/2019 |1.2.1  | Adição da retrospectiva da 3ª iteração   | Jorge Luis       |  
+|29/05/2019 |1.3.0  | Definição da 4ª iteração                 | Messias Henrique |  
 
 # 1ª Iteração
 ## Informações básicas
@@ -477,3 +478,67 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ### Dificuldades
 * Concluir algumas atividades durante o desenvolvimento, com o das técnicas de autenticação de usuários.
 * O desenvolvimento das atividades do projeto foi afetado por atividades externas dos componentes do time, tempo apertado, problemas com integração contínua ocasionando mal entendimento do fluxo do projeto mas que foram resolvidos e terminado a tempo. 
+
+# 4ª Iteração
+## Informações básicas
+|Descrição           |Valor|
+|:---------------------:|:------------:|
+|**Número de iteração** |4             |
+|**Data de início**     |30/05/2019    |
+|**Data de término**    |13/06/2019    |
+|**Duração**            |15 dias       |
+|**Pontos planejados**  |60            |
+
+## Papéis
+
+Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (**Done**). No entanto, um integrante não pode revisar o código implementado por ele mesmo.
+
+|Papel |Nome |Github |
+|:-----------------------:|:---------------:|:----------------:|
+|Desenvolvedor e Avaliador|João Victor      |[@victor_campelo](https://github.com/VictorCampelo "Victor Campelo")|
+|Desenvolvedor e Avaliador|Jorge Luis       |[@Jorgeluispinho](https://github.com/Jorgeluispinho "Jorge Luis")|
+|Desenvolvedor e Avaliador|Messias Henrique |[@messias-henrique](https://github.com/messias-henrique "Messias Henrique")|
+
+## História Planejada
+<table cellspacing="0" border="0">
+	<colgroup span="2" width="208"></colgroup>
+	<colgroup width="288"></colgroup>
+	<colgroup span="3" width="208"></colgroup>
+	<tr>
+		<td height="17" align="center"><b>Iteração</b></td>
+		<td align="center"><b><font face="Liberation Serif">Caso de Uso</font></b></td>
+		<td align="center"><b><font face="Liberation Serif">Atividades</font></b></td>
+		<td align="center"><b><font face="Liberation Serif">Responsável</font></b></td>
+		<td align="center"><b><font face="Liberation Serif">Pontos</font></b></td>
+		<td align="center"><b><font face="Liberation Serif">Finalizada</font></b></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
+                <td rowspan=2 align="center"><font face="Liberation Serif"> UC5 </font></td>
+		<td align="left"><font face="Liberation Serif">Envio de e-mail informando o usuário sobre o status de um chamado</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">15</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>  
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Envio de e-mail informando o usuário sobre a conclusão de uma manutenção</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">15</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
+                <td rowspan=2 align="center"><font face="Liberation Serif"> UC6 </font></td>
+		<td align="left"><font face="Liberation Serif">Geração de relatório de um chamado realizado por um bolsista</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">15</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>  
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif">Geração de relatório de uma manutenção realizado por um bolsista</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">15</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
