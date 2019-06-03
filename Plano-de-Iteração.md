@@ -484,8 +484,8 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 |Descrição           |Valor|
 |:---------------------:|:------------:|
 |**Número de iteração** |4             |
-|**Data de início**     |30/05/2019    |
-|**Data de término**    |13/06/2019    |
+|**Data de início**     |04/05/2019    |
+|**Data de término**    |20/06/2019    |
 |**Duração**            |15 dias       |
 |**Pontos planejados**  |60            |
 
