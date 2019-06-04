@@ -487,7 +487,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 |**Data de início**     |04/05/2019    |
 |**Data de término**    |20/06/2019    |
 |**Duração**            |15 dias       |
-|**Pontos planejados**  |60            |
+|**Pontos planejados**  |62            |
 
 ## Papéis
 
@@ -514,17 +514,31 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
-                <td rowspan=2 align="center"><font face="Liberation Serif"> UC5 </font></td>
+                <td rowspan=4 align="center"><font face="Liberation Serif"> UC5 </font></td>
 		<td align="left"><font face="Liberation Serif">Envio de e-mail informando o usuário sobre o status de um chamado</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">15</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>  
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Envio de e-mail informando o usuário sobre a conclusão de uma manutenção</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
-		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">15</font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+        <tr>
+		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif"> E-mail com a conclusão de um chamado</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+	</tr>
+<tr>
+		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
+		<td align="left"><font face="Liberation Serif"> E-mail com a conclusão de uma manutenção</font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
         <tr>
@@ -538,7 +552,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Geração de relatório de uma manutenção realizado por um bolsista</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">15</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
