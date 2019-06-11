@@ -556,3 +556,12 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">15</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
 	</tr>
+</table>
+
+## Testes
+|Descrição              |Issue         |
+|:---------------------:|:------------:|
+|Teste com autenticação do Usuário |<a href="https://github.com/ES2-UFPI/Equipac/issues/93">#93</a>            |
+|Teste com autenticação do Bolsista     |<a href="https://github.com/ES2-UFPI/Equipac/issues/94">#94</a>|
+|Teste com autenticação do Supervisor    |<a href="https://github.com/ES2-UFPI/Equipac/issues/95">#95</a>|
+|Teste com autenticação do Admin           |<a href="https://github.com/ES2-UFPI/Equipac/issues/96">#96</a>|
