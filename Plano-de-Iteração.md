@@ -9,6 +9,7 @@
 |10/05/2019 |1.2.0  | Definição da 3ª iteração                 | Jorge Luis       |  
 |29/05/2019 |1.2.1  | Adição da retrospectiva da 3ª iteração   | Jorge Luis       |  
 |29/05/2019 |1.3.0  | Definição da 4ª iteração                 | Messias Henrique |  
+|10/06/2019 |1.3.1  | Indicação dos testes unitários realizados| Messias Henrique | 
 
 # 1ª Iteração
 ## Informações básicas
@@ -559,9 +560,8 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 </table>
 
 ## Testes
-|Descrição              |Issue         |
-|:---------------------:|:------------:|
-|Teste com autenticação do Usuário |<a href="https://github.com/ES2-UFPI/Equipac/issues/93">#93</a>            |
-|Teste com autenticação do Bolsista     |<a href="https://github.com/ES2-UFPI/Equipac/issues/94">#94</a>|
-|Teste com autenticação do Supervisor    |<a href="https://github.com/ES2-UFPI/Equipac/issues/95">#95</a>|
-|Teste com autenticação do Admin           |<a href="https://github.com/ES2-UFPI/Equipac/issues/96">#96</a>|
+|Descrição                           |Issue                                                             |Responsável |
+|:----------------------------------:|:----------------------------------------------------------------:|:-------------:|
+|Teste com autenticação do Usuário   |<a href="https://github.com/ES2-UFPI/Equipac/issues/93">#93</a>   |Victor Campelo |
+|Teste com autenticação do Bolsista  |<a href="https://github.com/ES2-UFPI/Equipac/issues/94">#94</a>   |Victor Campelo |
+|Teste relatório de Chamado          |<a href="https://github.com/ES2-UFPI/Equipac/issues/109">#109</a> |Victor Campelo |
