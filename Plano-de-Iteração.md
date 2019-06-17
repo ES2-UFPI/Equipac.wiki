@@ -10,6 +10,7 @@
 |29/05/2019 |1.2.1  | Adição da retrospectiva da 3ª iteração   | Jorge Luis       |  
 |29/05/2019 |1.3.0  | Definição da 4ª iteração                 | Messias Henrique |  
 |10/06/2019 |1.3.1  | Indicação dos testes unitários realizados| Messias Henrique | 
+|17/06/2019 |1.3.2  | Adição da retrospectiva da 4ª iteração   | Messias Henrique | 
 
 # 1ª Iteração
 ## Informações básicas
@@ -519,7 +520,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif">Envio de e-mail informando o usuário sobre o status de um chamado</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>  
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
@@ -533,14 +534,14 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif"> E-mail com a conclusão de um chamado</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 <tr>
 		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif"> E-mail com a conclusão de uma manutenção</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
@@ -548,20 +549,32 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td align="left"><font face="Liberation Serif">Geração de relatório de um chamado realizado por um bolsista</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">15</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>  
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Geração de relatório de uma manutenção realizado por um bolsista</font></td>
 		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">15</font></td>
-		<td align="center"><font face="Liberation Serif"><ul><li> [ ] ok</li></ul></font></td>
+		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
 </table>
 
 ## Testes
 |Descrição                           |Issue                                                             |Responsável |
 |:----------------------------------:|:----------------------------------------------------------------:|:-------------:|
-|Teste com autenticação do Usuário   |<a href="https://github.com/ES2-UFPI/Equipac/issues/93">#93</a>   |Victor Campelo |
-|Teste com autenticação do Bolsista  |<a href="https://github.com/ES2-UFPI/Equipac/issues/94">#94</a>   |Victor Campelo |
-|Teste relatório de Chamado          |<a href="https://github.com/ES2-UFPI/Equipac/issues/109">#109</a> |Victor Campelo |
+|Teste com autenticação do Usuário|<a href="https://github.com/ES2-UFPI/Equipac/issues/93">#93</a>|Victor Campelo|
+|Teste com autenticação do Bolsista|<a href="https://github.com/ES2-UFPI/Equipac/issues/94">#94</a>|Victor Campelo|
+|Teste E-mail Equipamento| <a href="https://github.com/ES2-UFPI/Equipac/issues/95">#95</a>|Messias Henrique|
+|Teste E-mail Chamado| <a href="https://github.com/ES2-UFPI/Equipac/issues/96">#96</a>|Jorge Luis|
+|Teste relatório manutenção| <a href="https://github.com/ES2-UFPI/Equipac/issues/108">#108</a>|Messias Henrique|
+|Teste relatório de Chamado|<a href="https://github.com/ES2-UFPI/Equipac/issues/109">#109</a> |Victor Campelo|
+
+
+## Retrospectiva
+
+### O que foi feito?
+* 
+
+### O que não foi feito?
+* 
