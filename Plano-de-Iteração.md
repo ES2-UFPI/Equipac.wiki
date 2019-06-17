@@ -518,7 +518,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
                 <td rowspan=4 align="center"><font face="Liberation Serif"> UC5 </font></td>
 		<td align="left"><font face="Liberation Serif">Envio de e-mail informando o usuário sobre o status de um chamado</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>  
@@ -539,7 +539,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 <tr>
 		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif"> E-mail com a conclusão de uma manutenção</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/messias-henrique">Messias Henrique</a></font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">8</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
@@ -554,7 +554,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
         <tr>
 		<td height="17" align="center"><font face="Liberation Serif">4ª Iteração</font></td>
 		<td align="left"><font face="Liberation Serif">Geração de relatório de uma manutenção realizado por um bolsista</font></td>
-		<td align="left"><font face="Liberation Serif"><a href="https://github.com/Jorgeluispinho">Jorge Luis</a></font></font></td>
+		<td align="left"><font face="Liberation Serif"><a href="https://github.com/VictorCampelo">Victor Campelo</a></font></font></td>
 		<td align="center" sdval="13" sdnum="1046;"><font face="Liberation Serif">15</font></td>
 		<td align="center"><font face="Liberation Serif"><ul><li> [x] ok</li></ul></font></td>
 	</tr>
@@ -574,7 +574,15 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 ## Retrospectiva
 
 ### O que foi feito?
-* 
+* Envio de e-mail informando o usuário sobre status de um Chamado.
+* Envio de e-mail informando o usuário sobre o status de uma Manutenção.
+* Envio de e-mail informando a conclusão de um Chamado.
+* Envio de e-mail informando a conclusão de uma Manutenção.
+* Geração de relatório em PDF de um Chamado realizado por um Bolsista.
+* Geração de relatório em PDF de uma Manutenção realizada por um Bolsista.
 
 ### O que não foi feito?
-* 
+*
+### Dificuldades
+* Adição de testes unitários ao projeto.
+* Erros com testes integrados ao Travis CI.
