@@ -474,9 +474,6 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 * Alteração de um usuário (Edição) feito pelo Admin 
 * Cadastro de Admin feito por outro admin 
 
-### O que não foi feito?
-* 
-
 ### Dificuldades
 * Concluir algumas atividades durante o desenvolvimento, com o das técnicas de autenticação de usuários.
 * O desenvolvimento das atividades do projeto foi afetado por atividades externas dos componentes do time, tempo apertado, problemas com integração contínua ocasionando mal entendimento do fluxo do projeto mas que foram resolvidos e terminado a tempo. 
@@ -581,8 +578,6 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 * Geração de relatório em PDF de um Chamado realizado por um Bolsista.
 * Geração de relatório em PDF de uma Manutenção realizada por um Bolsista.
 
-### O que não foi feito?
-*
 ### Dificuldades
 * Adição de testes unitários ao projeto.
 * Erros com testes integrados ao Travis CI.
